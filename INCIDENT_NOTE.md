@@ -39,10 +39,22 @@ Copy the block below once for every fault you fixed.
 ### Fault 3
 
 - **Symptom:** what someone saw, and which message it explains.
+
+  Store 1 manager, 08:40. April is about £3,000 below what our tills recorded.
+- **Root cause:** the file and function, and why the code gave the wrong result.
+
+  In extract.py, in PAYMENTS_SQL, at the end of the query: p.payment_date <= :end
+- **Fix:** what you changed.
+
+  p.payment_date < CAST(:end AS date)+1
+- **Prevention:** a test, a check or a habit that would catch this next time.
+
+### Fault 4
+
+- **Symptom:** what someone saw, and which message it explains.
 - **Root cause:** the file and function, and why the code gave the wrong result.
 - **Fix:** what you changed.
 - **Prevention:** a test, a check or a habit that would catch this next time.
-
 ## Checks after the fixes
 
 Paste the last lines that `python run_pipeline.py` prints on its second run, and the summary line
