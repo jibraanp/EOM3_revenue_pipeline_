@@ -52,8 +52,14 @@ Copy the block below once for every fault you fixed.
 ### Fault 4
 
 - **Symptom:** what someone saw, and which message it explains.
+
+  Customer services, 09:05. The report says there were no payments for unreturned rentals in any month. We know a film rented from store 2 in March has never come back.
 - **Root cause:** the file and function, and why the code gave the wrong result.
+
+  In file transform.py, in function clean_payments, in method dropna: ()
 - **Fix:** what you changed.
+
+  dropna(subset="payment_id")
 - **Prevention:** a test, a check or a habit that would catch this next time.
 ## Checks after the fixes
 
