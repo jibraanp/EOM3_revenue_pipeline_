@@ -26,6 +26,19 @@ Copy the block below once for every fault you fixed.
 ### Fault 2
 
 - **Symptom:** what someone saw, and which message it explains.
+
+  Finance, 08:25. Reminder: we resubmitted store 2's April target on 10 April. The later submission replaces the earlier one.
+- **Root cause:** the file and function, and why the code gave the wrong result.
+
+  In file tranform.py, in function clean_targets, all rows are kept
+- **Fix:** what you changed.
+
+  added .drop_duplicates(subset = ["store_id", "month"], keep = "last") to the end
+- **Prevention:** a test, a check or a habit that would catch this next time.
+
+### Fault 3
+
+- **Symptom:** what someone saw, and which message it explains.
 - **Root cause:** the file and function, and why the code gave the wrong result.
 - **Fix:** what you changed.
 - **Prevention:** a test, a check or a habit that would catch this next time.
