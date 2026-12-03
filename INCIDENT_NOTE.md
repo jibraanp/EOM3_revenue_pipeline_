@@ -87,8 +87,14 @@ Paste the last lines that `python run_pipeline.py` prints on its second run, and
 from `pytest`.
 
 ```
-(paste here)
+Loaded 6 rows into jp_store_monthly_revenue
+Loaded: £60,797.86 from 14,414 payments
+Source: £60,797.86 from 14,414 payments
+Totals match the source: True
+
+6 passed in 1.10s
 ```
+
 
 ## Anything still open
 
