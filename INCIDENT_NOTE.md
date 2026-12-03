@@ -61,6 +61,26 @@ Copy the block below once for every fault you fixed.
 
   dropna(subset="payment_id")
 - **Prevention:** a test, a check or a habit that would catch this next time.
+
+### Fault 5
+
+- **Symptom:** what someone saw, and which message it explains.
+
+  Finance, 08:20. We sent targets for both stores for February, March and April. The report doesn't show a single target.
+- **Root cause:** the file and function, and why the code gave the wrong result.
+
+  In file transform.py, in function clean_targets: methods extract(r"Store (\d)") and to_datetime()
+- **Fix:** what you changed.
+  
+  changed the regex in extract() to r"(?i)store[\s-]*0*(\d+)" and included dayfirst = True in to_datetime()
+- **Prevention:** a test, a check or a habit that would catch this next time.
+
+### Fault 6
+
+- **Symptom:** what someone saw, and which message it explains.
+- **Root cause:** the file and function, and why the code gave the wrong result.
+- **Fix:** what you changed.
+- **Prevention:** a test, a check or a habit that would catch this next time.
 ## Checks after the fixes
 
 Paste the last lines that `python run_pipeline.py` prints on its second run, and the summary line
